@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+scipy
+# For experiments/01 on Colab:
+# transformer_lens
+# datasets
